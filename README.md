@@ -1,5 +1,7 @@
-Smart Disaster Management System
+# Smart Disaster Management System
 Description:
+
+
 An ESP32-based IoT disaster monitoring and alert system developed and tested using the **Wokwi online simulator**. The system monitors conditions such as fire, gas leakage, flooding, heavy rainfall, high temperature, human motion, and emergency SOS. It provides local alerts through an LCD, RGB LED, buzzer, and relay, while **Blynk IoT** enables real-time monitoring and mobile push notifications.
 
  🧪 **Simulation:** The complete circuit and program are implemented and tested in **Wokwi**, with potentiometers used to simulate rain and water-level sensors.
